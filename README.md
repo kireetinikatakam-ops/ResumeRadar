@@ -1,95 +1,93 @@
-# 🚀 ResumeRadar
+# <div align="center">🚀 ResumeRadar</div>
 
-### 🎯 Scan. Analyze. Improve.
+<div align="center">
 
-**ResumeRadar** is an ATS-focused resume analysis and optimization platform designed to help job seekers understand how their resumes perform, identify areas for improvement, and better align their resumes with job descriptions.
+### Scan. Analyze. Improve.
 
-Whether you're preparing for internships, placements, or professional opportunities, ResumeRadar helps you make your resume clearer, stronger, and more effective.
+**Your resume deserves more than a quick scan.**
 
----
+An ATS-focused resume analysis and optimization platform designed to help job seekers identify resume gaps, match job descriptions, and improve their professional profiles.
 
-## 📌 Table of Contents
+<br/>
 
-- [🌟 Overview](#-overview)
-- [✨ Features](#-features)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [📁 Project Structure](#-project-structure)
-- [📋 Prerequisites](#-prerequisites)
-- [⚙️ Installation and Setup](#️-installation-and-setup)
-- [🔐 Environment Variables](#-environment-variables)
-- [🗄️ Supabase Setup](#️-supabase-setup)
-- [▶️ Running the Application](#️-running-the-application)
-- [☁️ Deployment](#️-deployment)
-- [🛡️ Security and Privacy](#️-security-and-privacy)
-- [⚠️ Limitations](#️-limitations)
-- [🔮 Future Improvements](#-future-improvements)
-- [📄 License](#-license)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Database-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+<br/>
+
+**[✨ Features](#-features) · [🛠️ Tech Stack](#️-tech-stack) · [⚙️ Installation](#️-installation-and-setup) · [🚀 Get Started](#️-running-the-application)**
+
+</div>
 
 ---
 
-## 🌟 Overview
+<h2 align="center">🌟 Overview</h2>
 
 ResumeRadar aims to simplify resume improvement through structured analysis and practical recommendations.
 
-The platform provides tools to:
+Whether you're preparing for internships, placements, or professional opportunities, ResumeRadar helps you make your resume clearer, stronger, and more effective.
 
-- 📄 Analyze uploaded resumes.
-- 🎯 Identify ATS-related issues.
-- 🔍 Compare resumes against job descriptions.
-- ✏️ Edit and improve resume content.
-- 🎨 Choose professional resume templates.
-- 📥 Export resumes in PDF and DOCX formats.
+<div align="center">
 
-The application combines a modern React frontend, a Python FastAPI backend, and Supabase for authentication and database management.
+### 📄 Scan → 🎯 Analyze → ✏️ Improve → 🚀 Apply
+
+</div>
 
 ---
 
-## ✨ Features
+<h2 align="center">✨ Features</h2>
 
 | Feature | Description |
-|---|---|
-| 📄 Resume Upload | Upload resumes in PDF and DOCX formats. |
-| 🎯 ATS Analysis | Identify formatting and content-related issues. |
-| 🔍 Job Description Matching | Compare resume content with target job descriptions. |
-| ✏️ Resume Editor | Edit and manage resume information. |
-| 🎨 Professional Templates | Choose from multiple resume layouts. |
-| 📥 Resume Export | Download resumes in PDF and DOCX formats. |
-| 🔐 Authentication | User registration and login through Supabase. |
-| 📂 Resume Management | Save and manage personal resumes. |
-| 🌓 Theme Support | Switch between light and dark themes. |
+|:---:|---|
+| 📄 **Resume Upload** | Upload resumes in PDF and DOCX formats. |
+| 🎯 **ATS Analysis** | Identify formatting and content-related issues. |
+| 🔍 **Job Description Matching** | Compare resume content with target job descriptions. |
+| ✏️ **Resume Editor** | Edit and manage resume information. |
+| 🎨 **Professional Templates** | Choose from multiple resume layouts. |
+| 📥 **Resume Export** | Download resumes in PDF and DOCX formats. |
+| 🔐 **Authentication** | User registration and login through Supabase. |
+| 📂 **Resume Management** | Save and manage personal resumes. |
+| 🌓 **Theme Support** | Switch between light and dark themes. |
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<div align="center">
 
 ### 💻 Frontend
-- React
-- Vite
-- JavaScript
-- HTML5
-- CSS3
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### ⚙️ Backend
-- Python
-- FastAPI
-- PyMuPDF
-- python-docx
 
-### 🗄️ Database and Authentication
-- Supabase
-- PostgreSQL
-- Supabase Auth
-- Row Level Security (RLS)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-### ☁️ Deployment and Tools
-- Vercel
-- Render
-- Git
-- GitHub
+### 🗄️ Database & Authentication
+
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+### ☁️ Deployment & Tools
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+</div>
 
 ---
 
-## 📁 Project Structure
+<h2 align="center">📁 Project Structure</h2>
 
 ```text
 ResumeRader/
@@ -127,7 +125,7 @@ ResumeRader/
 
 ---
 
-## 📋 Prerequisites
+<h2 align="center">📋 Prerequisites</h2>
 
 Before getting started, make sure you have:
 
@@ -139,7 +137,7 @@ Before getting started, make sure you have:
 
 ---
 
-## ⚙️ Installation and Setup
+<h2 align="center">⚙️ Installation and Setup</h2>
 
 ### 1️⃣ Clone the Repository
 
@@ -174,7 +172,7 @@ Activate the environment:
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install the required dependencies:
+Install the dependencies:
 
 ```powershell
 pip install -r requirements.txt
@@ -186,13 +184,13 @@ If PowerShell blocks script execution, run:
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 ```
 
-Then activate the virtual environment again.
+Then activate the environment again.
 
 ---
 
-## 🔐 Environment Variables
+<h2 align="center">🔐 Environment Variables</h2>
 
-Environment variables are required to connect the application to Supabase and the backend API.
+Environment variables are required to connect ResumeRadar to Supabase and the backend API.
 
 ### 💻 Frontend Configuration
 
@@ -207,7 +205,7 @@ VITE_PARSER_API_URL=http://127.0.0.1:8001
 
 ### ⚙️ Backend Configuration
 
-Use `backend/.env.example` as a reference when configuring the backend environment.
+Use `backend/.env.example` as a reference.
 
 ```env
 ENVIRONMENT=development
@@ -222,44 +220,44 @@ PORT=8001
 3. Open **API / API Keys**.
 4. Copy your Project URL and publishable or anon key.
 
-Replace the example values with your actual configuration.
+Replace the example values with your own configuration.
 
-> ⚠️ Never upload `.env.local`, private credentials, or Supabase service-role keys to GitHub.
+> ⚠️ Never commit `.env.local`, private credentials, or Supabase service-role keys to GitHub.
 
 ---
 
-## 🗄️ Supabase Setup
+<h2 align="center">🗄️ Supabase Setup</h2>
 
 ResumeRadar uses Supabase for authentication and database management.
 
-### Steps
+### Setup Steps
 
-1. Create a new project on [Supabase](https://supabase.com/).
+1. Create a project on [Supabase](https://supabase.com/).
 2. Open the project's **SQL Editor**.
 3. Locate the migration files inside `supabase/migrations/`.
-4. Execute the following SQL migrations in the given order.
+4. Execute the following migrations in the given order.
 
 | Order | Migration File |
-|---|---|
+|:---:|---|
 | 1️⃣ | `001_initial_schema.sql` |
 | 2️⃣ | `002_row_level_security.sql` |
 | 3️⃣ | `003_resume_editor_and_privacy.sql` |
 | 4️⃣ | `004_production_security_hardening.sql` |
 
-5. Configure the frontend environment variables.
-6. Configure the required authentication settings.
+5. Configure your frontend environment variables.
+6. Configure the required Supabase authentication settings.
 
-**Important:** Run all migrations in sequence to ensure the database schema and security policies are configured correctly.
+**Important:** Run all migrations in sequence to ensure that the database schema and security policies are configured correctly.
 
 ---
 
-## ▶️ Running the Application
+<h2 align="center">▶️ Running the Application</h2>
 
 ResumeRadar requires two separate terminals to run the frontend and backend.
 
 ### 🖥️ Terminal 1 — Backend
 
-Navigate to the backend folder:
+Navigate to the backend directory:
 
 ```powershell
 cd backend
@@ -277,37 +275,51 @@ Start the FastAPI server:
 .\.venv\Scripts\uvicorn.exe main:app --host 127.0.0.1 --port 8001
 ```
 
-**Backend URL:**
+<div align="center">
+
+**⚙️ Backend**
 
 `http://127.0.0.1:8001`
 
-**Health Check:**
+**❤️ Health Check**
 
 `http://127.0.0.1:8001/api/v1/health`
 
+</div>
+
 ### 🌐 Terminal 2 — Frontend
 
-Navigate to the project root and run:
+Navigate to the project root:
+
+```powershell
+cd ResumeRader
+```
+
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-**Frontend URL:**
+<div align="center">
+
+**💻 Frontend**
 
 `http://localhost:5173/`
+
+</div>
 
 > 💡 Keep both terminals running while using the application. If you change the backend port, update the frontend API configuration accordingly.
 
 ---
 
-## ☁️ Deployment
+<h2 align="center">☁️ Deployment</h2>
 
 ResumeRadar supports separate frontend and backend deployment.
 
 ### 🌐 Frontend — Vercel
 
-1. Push your project to GitHub.
+1. Push the project to GitHub.
 2. Log in to [Vercel](https://vercel.com/).
 3. Import the ResumeRadar repository.
 4. Configure the required frontend environment variables.
@@ -329,13 +341,13 @@ After deployment:
 
 - Update the frontend backend API URL.
 - Configure the correct CORS origin.
-- Update Supabase Site URL.
+- Update the Supabase Site URL.
 - Add the deployed frontend domain to Supabase Redirect URLs.
 - Verify authentication and resume analysis functionality.
 
 ---
 
-## 🛡️ Security and Privacy
+<h2 align="center">🛡️ Security and Privacy</h2>
 
 ResumeRadar incorporates several security measures:
 
@@ -347,7 +359,7 @@ ResumeRadar incorporates several security measures:
 - 🛡️ Sanitized backend error responses.
 - 🔒 Protected authentication workflows.
 
-**Security Guidelines:**
+### Security Guidelines
 
 - Never commit private environment files.
 - Never expose Supabase service-role keys in frontend code.
@@ -357,7 +369,7 @@ ResumeRadar incorporates several security measures:
 
 ---
 
-## ⚠️ Limitations
+<h2 align="center">⚠️ Limitations</h2>
 
 - Scanned PDFs requiring OCR are not currently supported.
 - Resume analysis depends on the readability and quality of uploaded documents.
@@ -366,9 +378,9 @@ ResumeRadar incorporates several security measures:
 
 ---
 
-## 🔮 Future Improvements
+<h2 align="center">🔮 Future Improvements</h2>
 
-Some potential enhancements include:
+Potential enhancements include:
 
 - 🤖 More advanced resume recommendations.
 - 📷 OCR support for scanned resumes.
@@ -379,7 +391,7 @@ Some potential enhancements include:
 
 ---
 
-## 📄 License
+<h2 align="center">📄 License</h2>
 
 No license has been specified for this project yet.
 
@@ -387,10 +399,14 @@ No license has been specified for this project yet.
 
 <div align="center">
 
-### 🚀 ResumeRadar
+# 🚀 ResumeRadar
 
-**Scan. Analyze. Improve.**
+### Scan. Analyze. Improve.
 
-Built to help job seekers make every resume count.
+**Built to help job seekers make every resume count.**
+
+<br/>
+
+⭐ If you find this project interesting, consider giving it a star!
 
 </div>
