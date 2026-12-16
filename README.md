@@ -10,15 +10,7 @@ An ATS-focused resume analysis and optimization platform designed to help job se
 
 <br/>
 
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Database-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-<br/>
-
-**[✨ Features](#-features) · [🛠️ Tech Stack](#️-tech-stack) · [⚙️ Installation](#️-installation-and-setup) · [🚀 Get Started](#️-running-the-application)**
+**✨ Features · 🛠️ Tech Stack · ⚙️ Installation · 🚀 Get Started**
 
 </div>
 
@@ -41,7 +33,7 @@ Whether you're preparing for internships, placements, or professional opportunit
 <h2 align="center">✨ Features</h2>
 
 | Feature | Description |
-|:---:|---|
+|---|---|
 | 📄 **Resume Upload** | Upload resumes in PDF and DOCX formats. |
 | 🎯 **ATS Analysis** | Identify formatting and content-related issues. |
 | 🔍 **Job Description Matching** | Compare resume content with target job descriptions. |
@@ -238,7 +230,7 @@ ResumeRadar uses Supabase for authentication and database management.
 4. Execute the following migrations in the given order.
 
 | Order | Migration File |
-|:---:|---|
+|---|---|
 | 1️⃣ | `001_initial_schema.sql` |
 | 2️⃣ | `002_row_level_security.sql` |
 | 3️⃣ | `003_resume_editor_and_privacy.sql` |
@@ -391,9 +383,21 @@ Potential enhancements include:
 
 ---
 
-<h2 align="center">📄 License</h2>
+<h2 align="center">📄 License & Copyright</h2>
 
-No license has been specified for this project yet.
+<div align="center">
+
+**© 2026 Kireetini Katakam. All Rights Reserved.**
+
+**ResumeRadar is an independently developed proprietary project.**
+
+</div>
+
+All original source code, designs, branding, documentation, and project materials of ResumeRadar are the intellectual property of **Kireetini Katakam**, except for third-party components governed by their respective licenses.
+
+No permission is granted to copy, reproduce, modify, redistribute, publish, or commercially use this project's original materials without prior written permission from the copyright owner.
+
+**This project is proprietary software and is not released under an open-source license.**
 
 ---
 
