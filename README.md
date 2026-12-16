@@ -1,6 +1,8 @@
  <div align="center">
 
-# 🚀 ResumeRadar
+<h1 align="center">
+  <span style="font-size: 80px; font-weight: 900;">🚀 ResumeRadar</span>
+</h1>
 
 ### Scan. Analyze. Improve.
 
