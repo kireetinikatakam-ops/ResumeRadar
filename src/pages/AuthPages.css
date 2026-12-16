@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Auth Pages — Warm Luxury Editorial Card Layout (Light & Dark Modes)
+   ========================================================================== */
+
+.rr-auth-shell {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+
+.rr-auth-ambient {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    55% 48% at 50% 18%,
+    rgba(214, 180, 122, 0.18) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.rr-auth-topbar {
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-navbar);
+  backdrop-filter: blur(12px);
+}
+
+.rr-auth-topbar-inner {
+  height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rr-auth-main {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px 56px;
+}
+
+.rr-auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 34px 32px 28px;
+  border-radius: var(--radius-xl);
+  border-color: var(--accent-gold-border);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rr-auth-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rr-auth-card-head h1 {
+  font-size: 1.62rem;
+  letter-spacing: -0.03em;
+}
+
+.rr-auth-card-head p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.rr-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.rr-input-password-wrap {
+  position: relative;
+}
+
+.rr-input-password-wrap input {
+  padding-right: 42px;
+}
+
+.rr-password-eye {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-xs);
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rr-password-eye:hover {
+  color: var(--text-primary);
+  background: var(--accent-gold-soft);
+}
+
+.rr-auth-alert {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.rr-auth-alert svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.rr-auth-alert.error {
+  background: var(--status-risk-bg);
+  border: 1px solid var(--status-risk-border);
+  color: var(--status-risk);
+}
+
+.rr-auth-alert.success {
+  background: var(--status-pass-bg);
+  border: 1px solid var(--status-pass-border);
+  color: var(--status-pass);
+}
+
+.rr-auth-alert.info {
+  background: var(--accent-gold-soft);
+  border: 1px solid var(--accent-gold-border);
+  color: var(--text-secondary);
+}
+
+.rr-auth-footer {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.rr-auth-footer a {
+  color: var(--accent-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rr-auth-security-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.rr-auth-security-note svg {
+  color: var(--accent-primary);
+}
+
+@media (max-width: 520px) {
+  .rr-auth-card {
+    padding: 26px 20px 22px;
+  }
+}

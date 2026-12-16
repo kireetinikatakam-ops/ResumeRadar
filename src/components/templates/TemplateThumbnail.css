@@ -1,0 +1,540 @@
+/* ==========================================================================
+   Structural Miniature Thumbnails — Accurately Mirroring All 4 Real Layouts
+   ========================================================================== */
+
+.rr-thumb {
+  background: #ffffff;
+  color: #1f1a15;
+  border-radius: 10px;
+  border: 1px solid rgba(33, 27, 22, 0.14);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  box-shadow: 0 8px 20px -12px rgba(0, 0, 0, 0.28);
+}
+
+.rr-thumb-lg {
+  aspect-ratio: 8.5 / 10.2;
+  width: 100%;
+  font-size: 9px;
+}
+
+.rr-thumb-sm {
+  height: 92px;
+  width: 100%;
+  font-size: 6.5px;
+  border-radius: 7px;
+  box-shadow: 0 3px 10px -6px rgba(0, 0, 0, 0.22);
+}
+
+/* Shared Micro Skeleton Primitives */
+.rr-th-body {
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.rr-thumb-sm .rr-th-body {
+  padding: 5px 7px 6px;
+  gap: 4px;
+}
+
+.rr-th-block {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rr-thumb-sm .rr-th-block {
+  gap: 2px;
+}
+
+.rr-th-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.rr-th-line {
+  display: block;
+  height: 3.5px;
+  border-radius: 2px;
+  background: #d5cfc7;
+}
+
+.rr-thumb-sm .rr-th-line {
+  height: 2.3px;
+}
+
+.rr-th-line.strong {
+  background: #3d352e;
+}
+
+.rr-th-line.muted {
+  background: #b8afa4;
+}
+
+.rr-th-bullet-line {
+  display: block;
+  height: 3.2px;
+  margin-left: 7px;
+  border-radius: 2px;
+  background: #dcd6ce;
+  position: relative;
+}
+
+.rr-thumb-sm .rr-th-bullet-line {
+  height: 2px;
+  margin-left: 4px;
+}
+
+.rr-th-bullet-line::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 0.6px;
+  width: 2.2px;
+  height: 2.2px;
+  border-radius: 50%;
+  background: #7c7166;
+}
+
+.w-95 { width: 95%; }
+.w-92 { width: 92%; }
+.w-90 { width: 90%; }
+.w-88 { width: 88%; }
+.w-85 { width: 85%; }
+.w-84 { width: 84%; }
+.w-82 { width: 82%; }
+.w-80 { width: 80%; }
+.w-78 { width: 78%; }
+.w-75 { width: 75%; }
+.w-70 { width: 70%; }
+.w-65 { width: 65%; }
+.w-62 { width: 62%; }
+.w-60 { width: 60%; }
+.w-55 { width: 55%; }
+.w-52 { width: 52%; }
+.w-50 { width: 50%; }
+.w-48 { width: 48%; }
+.w-25 { width: 25%; }
+.w-22 { width: 22%; }
+.w-20 { width: 20%; }
+.w-18 { width: 18%; }
+
+/* --------------------------------------------------------------------------
+   1. CLASSIC PROFESSIONAL — Centered Serif Corporate with Double Rule
+   -------------------------------------------------------------------------- */
+.rr-thumb-classic {
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #fffefb;
+}
+
+.rr-th-classic-head {
+  padding: 13px 14px 6px;
+  text-align: center;
+}
+
+.rr-thumb-sm .rr-th-classic-head {
+  padding: 6px 6px 3px;
+}
+
+.rr-th-classic-name {
+  font-size: 1.18em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #181410;
+}
+
+.rr-th-classic-sub {
+  font-size: 0.78em;
+  font-style: italic;
+  color: #6b5d4f;
+  margin-top: 1px;
+}
+
+.rr-th-classic-contact {
+  font-size: 0.64em;
+  color: #7d7063;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rr-th-classic-double-rule {
+  margin-top: 6px;
+  height: 3px;
+  border-top: 1.5px solid #1e1915;
+  border-bottom: 0.8px solid #9a7b4f;
+}
+
+.rr-thumb-sm .rr-th-classic-double-rule {
+  margin-top: 3px;
+  height: 2px;
+}
+
+.rr-th-classic-sec {
+  font-size: 0.68em;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: #221c16;
+  border-bottom: 0.9px solid #9a7b4f;
+  padding-bottom: 2px;
+  margin-bottom: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   2. MODERN MINIMAL — Asymmetric Tinted Left Sidebar + Spacious Main Column
+   -------------------------------------------------------------------------- */
+.rr-thumb-modern {
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.rr-th-modern-grid {
+  display: grid;
+  grid-template-columns: 34% 66%;
+  height: 100%;
+  flex: 1;
+}
+
+.rr-th-modern-side {
+  background: #eef2f6;
+  border-right: 1px solid #d7e0ea;
+  padding: 11px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rr-thumb-sm .rr-th-modern-side {
+  padding: 5px 5px;
+  gap: 2px;
+}
+
+.rr-th-modern-monogram {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  background: #3b556e;
+  color: #ffffff;
+  font-size: 0.82em;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.rr-thumb-sm .rr-th-modern-monogram {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  margin-bottom: 2px;
+}
+
+.rr-th-modern-side-sec {
+  font-size: 0.62em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #3b556e;
+  margin-bottom: 1px;
+}
+
+.rr-th-modern-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.rr-th-modern-pills span {
+  height: 6px;
+  width: 26px;
+  border-radius: 3px;
+  background: #ffffff;
+  border: 0.7px solid #c5d2e0;
+}
+
+.rr-thumb-sm .rr-th-modern-pills span {
+  height: 4px;
+  width: 15px;
+}
+
+.rr-th-modern-main {
+  padding: 12px 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #ffffff;
+}
+
+.rr-thumb-sm .rr-th-modern-main {
+  padding: 5px 7px;
+  gap: 3px;
+}
+
+.rr-th-modern-name {
+  font-size: 1.24em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #18222e;
+  line-height: 1.1;
+}
+
+.rr-th-modern-role {
+  font-size: 0.74em;
+  font-weight: 500;
+  color: #3b556e;
+}
+
+.rr-th-modern-accent-bar {
+  width: 24px;
+  height: 2px;
+  background: #3b556e;
+  border-radius: 2px;
+  margin-top: 2px;
+}
+
+.rr-th-modern-sec {
+  font-size: 0.64em;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #3b556e;
+  margin-bottom: 1px;
+}
+
+.rr-th-modern-timeline {
+  border-left: 1.5px solid #c9d6e4;
+  padding-left: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rr-thumb-sm .rr-th-modern-timeline {
+  padding-left: 4px;
+  gap: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   3. TECH PROFESSIONAL — Dark Developer Banner + Skills Chips + Project Card
+   -------------------------------------------------------------------------- */
+.rr-thumb-tech {
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.rr-th-tech-banner {
+  background: #141b26;
+  color: #f8fafc;
+  padding: 11px 13px 9px;
+}
+
+.rr-thumb-sm .rr-th-tech-banner {
+  padding: 5px 7px 4px;
+}
+
+.rr-th-tech-name {
+  font-size: 1.15em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+.rr-th-tech-role {
+  font-size: 0.72em;
+  color: #5eead4;
+  font-weight: 500;
+  margin-top: 1px;
+}
+
+.rr-th-tech-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-size: 0.58em;
+  color: #cbd5e1;
+}
+
+.rr-thumb-sm .rr-th-tech-links {
+  margin-top: 2px;
+  gap: 4px;
+}
+
+.rr-th-tech-body {
+  padding: 9px 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.rr-thumb-sm .rr-th-tech-body {
+  padding: 4px 7px 5px;
+  gap: 3.5px;
+}
+
+.rr-th-tech-sec {
+  font-size: 0.66em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #0f172a;
+  border-left: 2.5px solid #0f766e;
+  padding-left: 5px;
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+
+.rr-th-tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.rr-th-tech-chips span {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-size: 0.6em;
+  padding: 1.5px 4.5px;
+  border-radius: 3px;
+  background: #ecfdf5;
+  border: 0.7px solid #99f6e4;
+  color: #115e59;
+  font-weight: 600;
+}
+
+.rr-thumb-sm .rr-th-tech-chips span {
+  padding: 0.5px 3px;
+}
+
+.rr-th-tech-card {
+  padding: 5px 6px;
+  border-radius: 4px;
+  background: #f8fafc;
+  border: 0.8px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rr-thumb-sm .rr-th-tech-card {
+  padding: 2.5px 4px;
+  gap: 1.5px;
+}
+
+.rr-th-tech-tag,
+.rr-th-tech-date {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-size: 0.58em;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   4. GRADUATE STARTER — Split Header + Highlighted Top Education Banner
+   -------------------------------------------------------------------------- */
+.rr-thumb-graduate {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: #ffffff;
+}
+
+.rr-th-grad-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 13px 7px;
+  border-bottom: 2px solid #b45309;
+}
+
+.rr-thumb-sm .rr-th-grad-head {
+  padding: 5px 7px 3px;
+  border-bottom-width: 1.5px;
+}
+
+.rr-th-grad-name {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.rr-th-grad-role {
+  font-size: 0.7em;
+  color: #b45309;
+  font-weight: 600;
+  margin-top: 1px;
+}
+
+.rr-th-grad-contact {
+  text-align: right;
+  font-size: 0.6em;
+  color: #6b7280;
+  line-height: 1.35;
+}
+
+.rr-th-grad-body {
+  padding: 9px 13px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.rr-thumb-sm .rr-th-grad-body {
+  padding: 4px 7px 5px;
+  gap: 3.5px;
+}
+
+.rr-th-grad-edu-box {
+  background: #fbf6ee;
+  border: 0.8px solid #edd9bc;
+  border-left: 3px solid #b45309;
+  border-radius: 4px;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rr-thumb-sm .rr-th-grad-edu-box {
+  padding: 3px 5px;
+  border-left-width: 2px;
+  gap: 1.5px;
+}
+
+.rr-th-grad-edu-label,
+.rr-th-grad-sec {
+  font-size: 0.64em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #92400e;
+}
+
+.rr-th-grad-sec {
+  border-bottom: 0.8px solid #ecd9be;
+  padding-bottom: 1.5px;
+  margin-bottom: 2px;
+}
+
+.rr-th-grad-chips {
+  display: flex;
+  gap: 3px;
+  margin-top: 2px;
+}
+
+.rr-th-grad-chips span {
+  height: 5.5px;
+  width: 24px;
+  border-radius: 999px;
+  background: #fef3c7;
+  border: 0.6px solid #fcd34d;
+}
+
+.rr-thumb-sm .rr-th-grad-chips span {
+  height: 3.5px;
+  width: 14px;
+}
