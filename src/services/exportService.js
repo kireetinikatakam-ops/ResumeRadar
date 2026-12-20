@@ -10,7 +10,7 @@ import { EDITOR_TEMPLATES, resolveTemplateKey } from '../data/templates';
 export { EDITOR_TEMPLATES };
 
 async function triggerExport(format, { fileName, templateKey, resume, atsSafe = false }) {
-  const endpoint = `${SERVICE_CONFIG.parserApiUrl}/export/${format}`;
+  const endpoint = `${SERVICE_CONFIG.parserApiUrl}/api/v1/export/${format}`;
   const resolvedKey = resolveTemplateKey(templateKey);
 
   let response;

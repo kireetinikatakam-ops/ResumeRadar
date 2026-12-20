@@ -105,7 +105,7 @@ export async function analyzeResumeDocument({ file, jobDescription = '', jobTitl
 
   let response;
   try {
-    response = await fetch(`${SERVICE_CONFIG.parserApiUrl}/analyze`, {
+    response = await fetch(`${SERVICE_CONFIG.parserApiUrl}/api/v1/analyze`, {
       method: 'POST',
       body: formData,
     });
@@ -153,7 +153,7 @@ export async function rematchJobDescription({
   jobDescription = '',
   jobTitle = '',
 }) {
-  const response = await fetch(`${SERVICE_CONFIG.parserApiUrl}/match-jd`, {
+  const response = await fetch(`${SERVICE_CONFIG.parserApiUrl}/api/v1/match-jd`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({

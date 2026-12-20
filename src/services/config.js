@@ -8,7 +8,7 @@
 export const SERVICE_CONFIG = {
   supabaseUrl: (import.meta.env.VITE_SUPABASE_URL || '').trim().replace(/\/+$/, ''),
   supabaseAnonKey: (import.meta.env.VITE_SUPABASE_ANON_KEY || '').trim(),
-  parserApiUrl: (import.meta.env.VITE_PARSER_API_URL || '/api/v1')
+  parserApiUrl: (import.meta.env.VITE_PARSER_API_URL || '')
     .trim()
     .replace(/\/+$/, ''),
 };
@@ -31,7 +31,7 @@ export function getBackendStatus() {
 
 export async function checkParserHealth() {
   try {
-    const res = await fetch(`${SERVICE_CONFIG.parserApiUrl}/health`, {
+    const res = await fetch(`${SERVICE_CONFIG.parserApiUrl}/api/v1/health`, {
       method: 'GET',
       headers: { Accept: 'application/json' },
     });
